@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnCode</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .hero {
+      padding: 50px;
+      text-align: center;
+      background: #f4f4f4;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: blue;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      padding: 20px;
+      width: 30%;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 80%;
+        margin-bottom: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>LearnCode</h2>
+</header>
+
+<section class="hero">
+  <h1>Learn Coding Easily</h1>
+  <p>Start your coding journey today</p>
+  <button class="btn">Get Started</button>
+</section>
+
+<section class="features">
+  <div class="card">Easy Courses</div>
+  <div class="card">Expert Mentors</div>
+  <div class="card">Job Ready Skills</div>
+</section>
+
+<footer>
+  <p>Contact: learncode@gmail.com</p>
+</footer>
+
+</body>
+</html>
